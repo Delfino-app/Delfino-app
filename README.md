@@ -1,36 +1,48 @@
-## Hello, I'm Delfino Torres! FullStack Web Developer
-<div>
- <a href="https://www.github.com/delfino-app">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=delfino-app&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=delfino-app&layout=compact&langs_count=16&theme=dark"/>
-</div>
- 
-## My Skills
- 
-<div>
-<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain-wordmark.svg" />
-<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" />
-<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" />
-</div>
- 
-##
+## Hi, I'm Delfino Torres 👋
 
-<div>
- <a href="https://api.whatsapp.com/send?phone=+244937147414&text=Ol%C3%A1!"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
- <!--<a href="https://www.instagram.com/delfino_app"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a> -->
- <a href="delfinoapp@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
- <a href="https://www.linkedin.com/in/delfino-app/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</div>
+**Fullstack Developer · AI & Systems Integration** — Luanda, Angola
 
-## Visitas no pefil - Atividade
+I connect systems and put AI into production. 7 years as a software developer, turning manual work into automated processes with APIs, webhooks and LLMs.
 
-<!-- visitors count  -->
+### What I work on
 
-<p align="center" >   
-  <img src="https://profile-counter.glitch.me/delfino-app/count.svg" />  
-</p>
+- **Systems integration** — connecting CRMs, chatbots, CMSs and databases through REST APIs and webhooks
+- **Applied AI** — RAG assistants, LLM-powered automation, embeddings and vector search
+- **Backend platforms** — Python (FastAPI) and PHP (Laravel) applications, from legacy migrations to products built from scratch
 
+### Recent work
 
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **Chatbot → CRM integration** | Sends a franchise network's WhatsApp leads straight into its CRM sales pipeline, with deduplication | Webhooks, REST APIs |
+| **NEO — RAG assistant** | Conversational assistant over a news archive, with query rewriting, intent classification and full logging | Python, FastAPI, LangChain, ChromaDB, GPT-4o-mini, PostgreSQL |
+| **Event-driven ingestion pipeline** | WordPress webhooks → ingestion API → PostgreSQL → embeddings → vector store, updated on every new article | Python, PostgreSQL, embeddings |
+| **Legacy system migration** | Academic management system for a theatre school, migrated with data import that reproduces the old system's rules | FastAPI, SQLModel, PostgreSQL |
+| **Colaí** | Creator marketplace for Angola, Portugal and Brazil, with bookings, video calls and Stripe payments | Laravel, PostgreSQL, Stripe |
+
+Most of this work is private client code. Public examples are in the pinned repositories below.
+
+### Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+### Currently
+
+- Studying Data Science at FIAP (2026–2028)
+- Building data engineering projects: PySpark, dbt and orchestration
+
+### Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/delfino-app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:delfinoapp@gmail.com)
